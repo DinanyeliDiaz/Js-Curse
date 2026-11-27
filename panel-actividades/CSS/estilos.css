@@ -1,33 +1,77 @@
-h1 {
-  /*color: navy;*/
-  color: white;
+* {
+  box-sizing: border-box;
 }
 
-h1, h2 {
-  /*color: navy;*/
-  color: white;
-}
-
-.lista .tarjeta {
-  border: 1px solid #cbd5e1;
+:root {
+  --color-principal: #2557e0;
+  --color-texto: #172033;
+  --color-borde: #cbd5e1;
 }
 
 body {
   font-family: system-ui, sans-serif;
-  color: #f5f7fc;
-  background-color: #000000;
+  color: var(--color-texto);
+  line-height: 1.5;
+  margin: 0;
+  padding: 1.5rem;
 }
 
-* {
-  box-sizing: border-box; /*Siempre poner al inicio*/
+#cabecera{
+    color: navy;
 }
 
-.tarjeta-actividad {
-   padding: 1rem;
-  border: 1px solid #cbd5e1;
-  margin-bottom: .8rem;
-} 
+h1 {
+  color: gray;
+}
 
-/*Los elementos de bloque, como h1, p, section o ul, ocupan todo el ancho disponible y se apilan uno debajo de otro.
-Los elementos en línea, como a, strong o span, solo ocupan lo que necesitan y se colocan seguidos, dentro de una línea de texto.*/
+.tarjeta-actividad{
+    list-style: none;
+    border: 1px solid var(--color-borde);
+    padding: 1rem;
+    margin-bottom: .8rem;
+    border-radius: 0.5rem;
+    box-shadow: 7px 7px 10px rgba(0, 0, 0, 0.1); /*derecha - abajo - difuminado*/
+    width: 200px;
+}
+.lista-actividades{
+    display: grid;
+    grid-template-columns:  repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;  
+    /*justify-content: space-between;*/
+}
+@media (max-width: 600px) {
+  body {
+   background-color: #8e1f1f;
+   color : white;
+  }
+}
+
+.formulario-actividad{
+display: flex;
+flex-direction: column;
+max-width: 400px;
+}
+
+button{
+    background: var(--color-principal);
+    color: white;
+    transition: background-color 0.2s;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 6px;
+    font-weight: 1000;
+    width: 200px;
+    align-self: center;
+    margin-top: 1rem;
+   
+}
+button:hover{
+    background-color: rgb(10, 10, 255);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none;
+  }
+}
 

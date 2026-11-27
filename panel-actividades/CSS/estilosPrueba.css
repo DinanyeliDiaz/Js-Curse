@@ -1,0 +1,140 @@
+h1 {
+  /*color: navy;*/
+  color: white;
+}
+
+h1, h2 {
+  /*color: navy;*/
+  color: white;
+}
+
+.lista .tarjeta {
+  border: 1px solid #cbd5e1;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  color: #f5f7fc;
+  background-color: #000000;
+}
+
+* {
+  box-sizing: border-box; /*Siempre poner al inicio*/
+}
+
+.tarjeta-actividad {
+   padding: 1rem;
+  border: 1px solid #cbd5e1;
+  margin-bottom: .8rem;
+} 
+
+/*Los elementos de bloque, como h1, p, section o ul, ocupan todo el ancho disponible y se apilan uno debajo de otro.
+Los elementos en línea, como a, strong o span, solo ocupan lo que necesitan y se colocan seguidos, dentro de una línea de texto.*/
+
+/*propiedad display
+
+block: ocupa todo el ancho y se apila.
+inline: fluye dentro de la línea, como el texto.
+none: oculta el elemento del todo, como si no estuviera.
+*/
+
+
+/*
+Posicionar
+position para sacar un elemento del flujo y colocarlo en un punto concreto. Su valor por defecto es static, 
+el flujo normal.
+
+relative, absolute, fixed y sticky, que sirven para casos puntuales: un icono pegado a una esquina, una barra 
+que se queda fija arriba al bajar.
+
+NO  abusar de position: absolute para colocarlo todo a mano. se vuelve un caos. lo correcto es Flex y grid, 
+que son sistemas de diseño que permiten colocar los elementos de forma más ordenada y flexible.
+*/
+
+/* Flexbox tiene dos ejes
+El eje principal es la dirección en la que se colocan los elementos, por defecto horizontal. A lo largo de este eje reparte justify-content.
+El eje cruzado es el perpendicular. En este eje alinea align-items.
+justify-content: space-between: reparte el espacio entre ellos
+align-items: center los centra verticalmente
+
+gap: pone un hueco uniforme entre los elementos
+flex-wrap: wrap permite que, si no caben, los elementos salten a la línea siguiente
+*/
+
+/*
+Al contenedor le pones display: grid y defines cuántas columnas quieres y de qué ancho con grid-template-columns:
+
+La unidad fr es una fracción del espacio disponible: 2fr 1fr haría la primera columna el doble de ancha que la segunda
+*/
+
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.lista-tareas {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.tarjeta-actividad {
+  display: flex;
+  justify-content: space-between;
+  gap: .8rem;
+}
+/*Mobile first*/
+.galeria {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 600px) {
+  .galeria {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+body {
+  font-size: 16px;
+  line-height: 1.5; /*espacio entre lineas*/
+}
+/*text-align, que decide a qué lado queda el texto dentro de su caja*/
+
+button:hover {
+  background: #1e40af;
+}
+
+button {
+  background: #1d4ed8;
+  transition: background-color 0.2s; /*La transición se pone en el estado normal, no en el :hover, para que funcione al entrar y al salir.*/
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none; /*Eso apaga las transiciones para quien lo haya pedido.*/
+  }
+}
+
+:root {
+  --principal: #1d4ed8;
+}
+.lista-tareas {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+@media (min-width: 600px) {
+  .lista-tareas {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+button {
+  background: var(--principal);
+  transition: background-color .2s;
+}
+button:hover {
+  background: #1e40af;
+}
