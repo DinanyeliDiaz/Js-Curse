@@ -88,3 +88,31 @@ function esValido(anuncio){
     return false;}
 }
 esValido("Comprar café");   // true
+
+//Arrays
+const tarea1 = {
+  titulo: "Comprar café",
+  prioridad: "alta",
+  estado: "pendiente",
+};
+
+tarea.titulo     // "Comprar café"
+tarea.estado     // "pendiente"
+
+tareas[0].titulo   // "Comprar café"
+tareas.length      // 2 (cantidad de elementos en el array)
+
+// crear: añadir una tarea al final
+tareas.push({ titulo: "Preparar dieta", prioridad: "media", estado: "pendiente" });
+
+// contar
+console.log(tareas.length);
+
+// recorrer e imprimir cada título
+for (const t of tareas) {
+  console.log(`${t.titulo} (${t.estado})`);
+}
+
+// filtrar las pendientes
+const pendientes = tareas.filter(t => t.estado === "pendiente");
+tareas.push({titulo:"Comprar cena", prioridad:"media", estado:"pendiente"});
