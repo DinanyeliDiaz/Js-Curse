@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Mi panel de actividades</h1>
+    <ul id="lista-tareas">
+        <li class="tarea">Comprar café</li>
+        <li class="tarea hecha">Preparar el informe</li>
+        <li class="tarea">Leer</li>
+    </ul>
+
+    <form action="">
+        <!--Cada campo del form debe tener un label asociado y la conexión se hace atravez del 
+        atributo for (del label) y id (del campo)   IMPORTANTE SIEMPRE HACER ESTO-->
+        <label for="titulo">Titulo de la tarea</label>
+        <input type="text" id="titulo" required maxlength="80">
+
+        <label for="descripcion">Descripción</label>
+        <textarea id="descripcion"></textarea>
+
+        <label for="prioridad">Prioridad</label>
+        <select id="prioridad">
+            <option>baja</option>
+            <option>media</option>
+            <option>alta</option>
+        </select>
+        <button>Crear tarea</button>
+        <!--Cuando varios campos forman un grupo con un sentido común, 
+        se envuelven en un fieldset, y el título de ese grupo va en un legend:-->
+
+        <fieldset>
+            <legend>Prioridad</legend>
+            <label><input type="radio" name="prioridad"> Baja</label>
+            <label><input type="radio" name="prioridad"> Alta</label>
+        </fieldset>
+
+        <!-- required marca un campo como obligatorio, y el navegador no deja enviar el 
+        formulario si está vacío. Y maxlength limita cuántos caracteres se pueden escribir-->
+        <input type="text" id="titulo" required maxlength="80">
+    </form>
+
+    <a href="">Volver</a>
+    <script src="Dom.js"></script> 
+</body>
+</html>
