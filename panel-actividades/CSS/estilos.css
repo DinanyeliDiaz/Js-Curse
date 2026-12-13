@@ -84,3 +84,7 @@ button:hover{
   }
 }
 
+#aviso{
+    color: red;
+    font-weight: bold;
+}
