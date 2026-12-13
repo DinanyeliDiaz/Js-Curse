@@ -8,31 +8,17 @@
 </head>
 <body>
     <header id="cabecera">
-        <h1 >Mi panel de actividades</h1>
+        <h1>Mi panel de actividades</h1>        
     </header>
 
     <main>
        <section>
-        
-        <ul class="lista-tareas">
-            <li class="tarea">Comprar helado <span class="badge-prioridad">Prioridad alta</span></li>
-            <li class="tarea">Preparar el informe <span class="badge-prioridad">Prioridad media</span></li>       
-            <li class="tarea">Comprar helado <span class="badge-prioridad">Prioridad alta</span></li>
-            <li class="tarea">Preparar el informe <span class="badge-prioridad">Prioridad media</span></li>
-
-            <!-- <h1>Mi panel de actividades</h1>
-        <ul id="lista-tareas">
-            <li class="tarea">Comprar café</li>
-            <li class="tarea">Leer</li>
-        </ul>-->
-
-
-        </ul> 
+            <ul id="lista-tareas" class="lista-tareas"></ul>
        </section>
 
        <section>
         <h2>Nueva tarea</h2>
-        <form class="formulario-actividad">
+        <form class="formulario-actividad" id="form-tarea">
             <label for="titulo" >Titulo de la tarea</label>
             <input type="text" id="titulo" required maxlength="80">
             
@@ -43,11 +29,13 @@
             <select id="prioridad">
                 <option>baja</option>
                 <option>media</option>
-                <option>alta</option>
+                <option>alta</option>                
             </select>
 
          <button>Crear tarea</button>
         </form>
+
+        <p id="aviso"></p>
        </section>
     </main>
 

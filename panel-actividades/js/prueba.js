@@ -116,3 +116,13 @@ for (const t of tareas) {
 // filtrar las pendientes
 const pendientes = tareas.filter(t => t.estado === "pendiente");
 tareas.push({titulo:"Comprar cena", prioridad:"media", estado:"pendiente"});
+
+
+/* EVENTOS MAS USADOS
+
+"click": un clic sobre un elemento, como el botón de completar o borrar.
+"submit": el envío de un formulario.
+"input": cada vez que cambia el valor de un campo mientras se escribe.
+
+
+*/
